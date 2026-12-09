@@ -10,17 +10,17 @@ body {
 }
 
 .container {
-  border: 1px solid #222c8c;
+  border: 1px solid #5b7fc7;
 }
 
 .header {
   display: flex;
-  padding: 10px 20px 0 20px;
+  padding: 10px 20px 15px 20px;
   border-bottom: 1px solid #ccc;
 }
 
 .title {
-  width: 300px;
+  width: 32%;
   font-weight: normal;
   border-bottom: 2px solid black;
   padding-top: 15px;
@@ -39,7 +39,7 @@ body {
 }
 
 .menu a {
-  color: #7fb0dc;
+  color: #337ab7;
   text-decoration: none;
 }
 
@@ -48,7 +48,7 @@ body {
 }
 
 .left {
-  width: 60%;
+  width: 50%;
   display: flex;
 }
 
@@ -61,8 +61,9 @@ body {
 
 .product img {
   display: block;
-  width: 90%;
-  height: 300px;
+  width: 80%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
   margin: 0 auto;
 }
 
@@ -78,10 +79,12 @@ body {
 }
 
 .btn {
-  background: #20258f;
+  background: #253097;
   color: white;
   border: none;
+  border-radius: 3px;
   padding: 10px 15px;
+  cursor: pointer;
 }
 
 .product .btn {
@@ -91,21 +94,23 @@ body {
 }
 
 .right {
-  width: 40%;
-  height: 480px;
+  width: 50%;
   position: relative;
+  min-height: 480px;
 }
 
 .right img {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  display: block;
 }
 
 .right h2 {
   position: absolute;
-  top: 40%;
+  top: 44%;
   left: 30%;
   font-size: 36px;
   font-weight: normal;
@@ -115,9 +120,8 @@ body {
 
 .right .btn {
   position: absolute;
-  top: 58%;
+  top: 60%;
   left: 30%;
-  background: #20258f;
   font-weight: bold;
   padding: 20px 50px;
 }

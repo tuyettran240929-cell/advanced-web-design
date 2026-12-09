@@ -6,26 +6,29 @@
 
 body {
   font-family: "Quicksand", Arial, sans-serif;
-  border: 2px solid #5b7fc7;      
+  border: 2px solid #5b7fc7;
 }
 
 .header {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  row-gap: 10px;
   padding: 15px 20px;
 }
 
 .logo {
-  width: 390px;                  
-  font-family: "Arial Black", Arial, sans-serif;
+  width: 390px;
+  font-family: "Poppins", Arial, sans-serif;
   font-size: 52px;
   font-style: italic;
-  font-weight: 900;
+  font-weight: 800;
   letter-spacing: 2px;
 }
 
 .menu {
   display: flex;
+  flex-wrap: wrap;
   list-style: none;
 }
 
@@ -40,7 +43,7 @@ body {
 }
 
 .icons {
-  margin-left: auto;              
+  margin-left: auto;
   display: flex;
   align-items: center;
 }
@@ -48,17 +51,17 @@ body {
 .icons > span {
   margin-right: 20px;
   font-size: 18px;
+  color: #000;
 }
 
-/* ô tìm kiếm */
 .search {
-  position: relative;             
+  position: relative;
 }
 
 .search input {
   width: 245px;
   height: 46px;
-  padding: 0 45px 0 15px;          
+  padding: 0 45px 0 15px;
   border: 1px solid #ccc;
   border-radius: 25px;
   font-size: 16px;
@@ -68,25 +71,28 @@ body {
 .search .glass {
   position: absolute;
   right: 15px;
-  top: 12px;
+  top: 15px;
   font-size: 16px;
 }
 
 .heading {
   font-weight: 400;
   font-size: 34px;
-  margin: 25px 0 70px 10%;        
+  margin: 25px 0 70px 10%;
 }
 
 .list {
   display: flex;
+  flex-wrap: wrap;
   gap: 38px;
   width: 80%;
   margin: 0 auto 30px 10%;
 }
 
 .card {
-  flex: 1;                         
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
   border: 1px solid #ddd;
   padding: 10px;
   text-align: center;
@@ -96,7 +102,8 @@ body {
 .card img {
   display: block;
   width: 100%;
-  height: 447px;
+  height: auto;
+  aspect-ratio: 2 / 3;
   object-fit: cover;
 }
 
@@ -112,9 +119,11 @@ body {
 }
 
 .card button {
+  align-self: center;
+  margin-top: auto;
   width: 60px;
   height: 46px;
-  border: 2px solid #0e0b01;       
+  border: 2px solid #000000;
   background: white;
   border-radius: 4px;
   font-size: 18px;
