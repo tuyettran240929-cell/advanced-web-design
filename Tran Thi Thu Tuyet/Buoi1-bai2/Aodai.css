@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Quicksand", Arial, sans-serif;
+  border: 2px solid #5b7fc7;      
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  width: 390px;                  
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 52px;
+  font-style: italic;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+
+.menu li {
+  margin-right: 40px;
+}
+
+.menu a {
+  color: #555;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.icons {
+  margin-left: auto;              
+  display: flex;
+  align-items: center;
+}
+
+.icons > span {
+  margin-right: 20px;
+  font-size: 18px;
+}
+
+/* ô tìm kiếm */
+.search {
+  position: relative;             
+}
+
+.search input {
+  width: 245px;
+  height: 46px;
+  padding: 0 45px 0 15px;          
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.search .glass {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  font-size: 16px;
+}
+
+.heading {
+  font-weight: 400;
+  font-size: 34px;
+  margin: 25px 0 70px 10%;        
+}
+
+.list {
+  display: flex;
+  gap: 38px;
+  width: 80%;
+  margin: 0 auto 30px 10%;
+}
+
+.card {
+  flex: 1;                         
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 3px;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 447px;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 23px;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.price {
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.card button {
+  width: 60px;
+  height: 46px;
+  border: 2px solid #0e0b01;       
+  background: white;
+  border-radius: 4px;
+  font-size: 18px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}

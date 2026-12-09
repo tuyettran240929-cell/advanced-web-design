@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+.container {
+  border: 1px solid #222c8c;
+}
+
+.header {
+  display: flex;
+  padding: 10px 20px 0 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.title {
+  width: 300px;
+  font-weight: normal;
+  border-bottom: 2px solid black;
+  padding-top: 15px;
+  padding-bottom: 8px;
+  margin-right: 55px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  padding-top: 5px;
+}
+
+.menu li {
+  margin-right: 25px;
+}
+
+.menu a {
+  color: #7fb0dc;
+  text-decoration: none;
+}
+
+.main-content {
+  display: flex;
+}
+
+.left {
+  width: 60%;
+  display: flex;
+}
+
+.product {
+  width: 50%;
+  padding: 15px;
+  padding-bottom: 55px;
+  position: relative;
+}
+
+.product img {
+  display: block;
+  width: 90%;
+  height: 300px;
+  margin: 0 auto;
+}
+
+.product p {
+  margin: 12px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.product b,
+.product del {
+  line-height: 26px;
+}
+
+.btn {
+  background: #20258f;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+}
+
+.product .btn {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+}
+
+.right {
+  width: 40%;
+  height: 480px;
+  position: relative;
+}
+
+.right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.right h2 {
+  position: absolute;
+  top: 40%;
+  left: 30%;
+  font-size: 36px;
+  font-weight: normal;
+  color: white;
+  white-space: nowrap;
+}
+
+.right .btn {
+  position: absolute;
+  top: 58%;
+  left: 30%;
+  background: #20258f;
+  font-weight: bold;
+  padding: 20px 50px;
+}
